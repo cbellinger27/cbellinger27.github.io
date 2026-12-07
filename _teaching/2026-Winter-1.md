@@ -10,11 +10,3 @@ location: "Ottawa, Canada"
 
 Object-oriented programming. Abstraction principles: information hiding and encapsulation. Linked lists, stacks, queues, binary search trees. Iterative and recursive processing of data structures. Virtual machines.
 
-Heading 1
-======
-
-Heading 2
-======
-
-Heading 3
-======
