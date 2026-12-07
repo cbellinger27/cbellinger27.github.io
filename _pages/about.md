@@ -35,7 +35,7 @@ I lead the Machine Intelligence and Robot Learning (MIRL) group and am a member 
 
 ## Prospective Students
 
-I am always looking for motivated computer science students who are interested in reinforcement learning, deep learning, and robotics. If you are interested, please apply to the appropriate graduate program and complete the linked form [here](https://forms.cloud.microsoft/r/Hij4NX6dzu). I will review all applicants deemed admissible by the admissions office. Note: due to email volumes, I am not able to respond to each applicant.  
+I am always looking for motivated computer science students who are interested in reinforcement learning, deep learning, and robotics. Note, you must have a BSc in computer science to be eligible. If you are interested, please apply to the appropriate computer science graduate program and complete the linked form [here](https://forms.cloud.microsoft/r/Hij4NX6dzu). I will review all applicants deemed admissible by the admissions office. Note: due to email volumes, I am not able to respond to each applicant.  
 
 ---
 
